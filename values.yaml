@@ -2,7 +2,8 @@
 replicaCount: 2
 image:
   repository: localhost:5000/notes-api
-  tag: v2
+  tag: v3
 database:
   password: localdevonly   # practice only
   storage: 1Gi
+appMessage: hello from kubernetes
