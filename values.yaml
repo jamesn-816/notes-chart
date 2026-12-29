@@ -2,7 +2,7 @@
 replicaCount: 2
 image:
   repository: localhost:5000/notes-api
-  tag: v99
+  tag: v1
 database:
   password: localdevonly   # practice only
   storage: 1Gi
