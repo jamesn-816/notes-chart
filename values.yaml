@@ -6,4 +6,4 @@ image:
 database:
   password: localdevonly   # practice only
   storage: 1Gi
-appMessage: hello from kubernetes
+appMessage: config change only
